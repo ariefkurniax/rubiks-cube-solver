@@ -490,7 +490,7 @@ function p2Dfs(cp2: number, ep2: number, sp2: number, depth: number, budget: Bud
 
 // Node budgets (tuned on the practice set; the whole set must stay well
 // under the 60s wall on a 1-CPU container).
-const NODES_PER_CUBE = 100000000;
+const NODES_PER_CUBE = 60000000;
 const P1_NODES_PER_DEPTH = 40000000;
 const P2_NODES_PER_TRY = 20000000;
 const MAX_P1_SOLS = 400;
